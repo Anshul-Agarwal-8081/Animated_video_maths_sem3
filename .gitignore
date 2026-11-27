@@ -1,0 +1,10 @@
+__pycache__/
+media/
+output/media/
+output/*.m4a
+output/*.txt
+output/video_only.mp4
+audio/*.raw.wav
+tools/*.onnx
+tools/*.bin
+*.pyc

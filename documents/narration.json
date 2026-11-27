@@ -1,0 +1,208 @@
+{
+ "voice": {
+  "engine": "Kokoro-82M (ONNX)",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "pause_s": 0.55,
+  "lead_in_s": 0.8,
+  "tail_s": 1.2
+ },
+ "scenes": {
+  "scene1": {
+   "title": "Hook and Motivation",
+   "lines": [
+    {
+     "spoken": "Stand in a mountain range and ask: where is the highest point, and where is the lowest?",
+     "sub": "Where is the highest point, and where is the lowest?"
+    },
+    {
+     "spoken": "Engineers ask the same question about cost, stress, and energy.",
+     "sub": "Engineers ask the same question about cost, stress and energy."
+    },
+    {
+     "spoken": "We describe the landscape with a function of two variables: z equals f of x comma y.",
+     "sub": "A landscape is a function of two variables: z = f(x, y)"
+    },
+    {
+     "spoken": "The numbers x and y fix a position on the ground; z is the height above it.",
+     "sub": "(x, y) fixes a position on the ground; z is the height above it."
+    }
+   ]
+  },
+  "scene2": {
+   "title": "Critical Points and the Gradient",
+   "lines": [
+    {
+     "spoken": "The partial derivative f sub x is the slope as we walk in the x direction, with y held fixed; f sub y is the slope in the y direction.",
+     "sub": "fₓ = slope walking in the x direction (y fixed); f_y = slope in the y direction."
+    },
+    {
+     "spoken": "Together they form the gradient: grad f equals partial f over partial x, comma, partial f over partial y.",
+     "sub": "The gradient collects both slopes."
+    },
+    {
+     "spoken": "The gradient points uphill, along the steepest ascent.",
+     "sub": "The gradient points uphill, along the steepest ascent."
+    },
+    {
+     "spoken": "Slide a point down this bowl, and watch its tangent plane.",
+     "sub": "Slide a point down the bowl and watch its tangent plane."
+    },
+    {
+     "spoken": "At the bottom the plane is horizontal, and the gradient is the zero vector.",
+     "sub": "At the bottom the tangent plane is horizontal and the gradient is zero."
+    },
+    {
+     "spoken": "So an interior critical point is where both first partial derivatives vanish, or where one fails to exist, as at the tip of a cone.",
+     "sub": "Critical point: both first partials vanish, or one does not exist (a cone's tip)."
+    }
+   ]
+  },
+  "scene3": {
+   "title": "Local Maxima, Minima and Saddle Points",
+   "lines": [
+    {
+     "spoken": "Take f of x comma y equals x squared plus y squared.",
+     "sub": "f(x, y) = x² + y²"
+    },
+    {
+     "spoken": "Both partial derivatives, two x and two y, vanish at the origin, where f equals zero.",
+     "sub": "fₓ = 2x and f_y = 2y both vanish at the origin, where f(0, 0) = 0."
+    },
+    {
+     "spoken": "Elsewhere x squared plus y squared is positive, so all nearby values are larger: a local minimum.",
+     "sub": "Elsewhere x² + y² > 0, so nearby values are larger: a local minimum."
+    },
+    {
+     "spoken": "Turn the bowl upside down, minus x squared minus y squared: nearby values are smaller, so the origin is a local maximum.",
+     "sub": "Flip it: −x² − y² ≤ 0 near the origin, so it is a local maximum."
+    },
+    {
+     "spoken": "Now take g of x comma y equals x squared minus y squared.",
+     "sub": "g(x, y) = x² − y²"
+    },
+    {
+     "spoken": "Cut along the x axis, and the curve rises; cut along the y axis, and it falls.",
+     "sub": "Along the x axis the curve rises; along the y axis it falls."
+    },
+    {
+     "spoken": "Arbitrarily close to the origin are higher and lower values: it is a saddle point, neither maximum nor minimum.",
+     "sub": "Higher and lower values lie arbitrarily close: a saddle point."
+    }
+   ]
+  },
+  "scene4": {
+   "title": "Contour Plots",
+   "lines": [
+    {
+     "spoken": "A contour plot slices the surface at a constant height, z equals c, and looks straight down.",
+     "sub": "Slice the surface at a constant height z = c, then look straight down."
+    },
+    {
+     "spoken": "Each curve joins points where f has the same value.",
+     "sub": "Each curve joins points where f has the same value."
+    },
+    {
+     "spoken": "For the bowl, x squared plus y squared equals c gives circles around the origin, with values increasing outward.",
+     "sub": "x² + y² = c gives circles; values increase outward."
+    },
+    {
+     "spoken": "Closed loops that rise outward mark a local minimum.",
+     "sub": "Closed loops, rising outward: local minimum."
+    },
+    {
+     "spoken": "For the upside down bowl the circles remain, but the values fall outward: a local maximum.",
+     "sub": "Same circles, values falling outward: local maximum."
+    },
+    {
+     "spoken": "For the saddle, x squared minus y squared equals c gives hyperbolas, and level zero is two lines crossing at the origin.",
+     "sub": "x² − y² = c gives hyperbolas; level 0 is two crossing lines."
+    },
+    {
+     "spoken": "Crossing level curves, high on two sides and low on the other two, mark a saddle point.",
+     "sub": "Curves crossing, high on two sides and low on two: saddle point."
+    }
+   ]
+  },
+  "scene5": {
+   "title": "Absolute Extrema",
+   "lines": [
+    {
+     "spoken": "A local extremum is the largest or smallest value near a point; an absolute extremum is the largest or smallest value on the whole region.",
+     "sub": "Local: extreme near a point.  Absolute: extreme on the whole region."
+    },
+    {
+     "spoken": "Take f equals x to the fourth minus two x squared plus y to the fourth minus two y squared, on the square from minus two to two.",
+     "sub": "f = x⁴ − 2x² + y⁴ − 2y²  on  −2 ≤ x, y ≤ 2"
+    },
+    {
+     "spoken": "The first derivatives, four x times x squared minus one, and four y times y squared minus one, vanish when x and y are each zero or plus or minus one: nine critical points.",
+     "sub": "fₓ = 4x(x² − 1) = 0 and f_y = 4y(y² − 1) = 0 give nine critical points."
+    },
+    {
+     "spoken": "The second derivatives are twelve x squared minus four, twelve y squared minus four, and f sub x y equals zero.",
+     "sub": "fₓₓ = 12x² − 4,  f_yy = 12y² − 4,  fₓ_y = 0"
+    },
+    {
+     "spoken": "At the origin D is sixteen and f sub x x is negative: a local maximum, with value zero.",
+     "sub": "(0, 0): D = 16, fₓₓ < 0: local maximum, f = 0"
+    },
+    {
+     "spoken": "At plus or minus one, plus or minus one, D is sixty four and f sub x x is positive: local minima with value minus two.",
+     "sub": "(±1, ±1): D = 64, fₓₓ > 0: local minima, f = −2"
+    },
+    {
+     "spoken": "At the other four points D is minus thirty two: saddle points.",
+     "sub": "(0, ±1) and (±1, 0): D = −32: saddle points, f = −1"
+    },
+    {
+     "spoken": "But the region has a boundary. At every corner f equals sixteen, yet the gradient there is not zero.",
+     "sub": "At each corner f = 16, yet the gradient there is (24, 24), not zero."
+    },
+    {
+     "spoken": "Compare all candidates: the absolute maximum is sixteen at the four corners, and the absolute minimum is minus two. Always check the boundary.",
+     "sub": "Absolute maximum 16 at (±2, ±2); absolute minimum −2 at (±1, ±1)."
+    }
+   ]
+  },
+  "scene6": {
+   "title": "Worked Example, Summary and Credits",
+   "lines": [
+    {
+     "spoken": "Let us apply the test to a new function: h of x comma y equals x cubed plus y cubed minus three x y.",
+     "sub": "h(x, y) = x³ + y³ − 3xy"
+    },
+    {
+     "spoken": "Setting h sub x and h sub y to zero gives y equals x squared and x equals y squared, so x is zero or one.",
+     "sub": "h_x = 3x² − 3y = 0 and h_y = 3y² − 3x = 0 give y = x², x = y²."
+    },
+    {
+     "spoken": "The critical points are zero comma zero and one comma one.",
+     "sub": "Critical points: (0, 0) and (1, 1)"
+    },
+    {
+     "spoken": "Here h sub x x equals six x, h sub y y equals six y, and h sub x y equals minus three.",
+     "sub": "hₓₓ = 6x,  h_yy = 6y,  hₓ_y = −3"
+    },
+    {
+     "spoken": "At the origin D equals zero minus nine, which is negative: a saddle.",
+     "sub": "(0, 0): D = 0 − 9 = −9 < 0: saddle point"
+    },
+    {
+     "spoken": "At one comma one, D is thirty six minus nine, which is twenty seven, and h sub x x is six: a local minimum, with value minus one.",
+     "sub": "(1, 1): D = 36 − 9 = 27 > 0, hₓₓ = 6 > 0: local minimum, h = −1"
+    },
+    {
+     "spoken": "In summary: D positive means a maximum or minimum, decided by the sign of f sub x x; D negative means a saddle; D zero, the test fails.",
+     "sub": "D > 0: max or min (sign of fₓₓ).  D < 0: saddle.  D = 0: inconclusive."
+    },
+    {
+     "spoken": "And on a closed region, list every candidate, including the boundary, and compare the values.",
+     "sub": "On a closed region: list every candidate, boundary included, and compare."
+    }
+   ],
+   "tail_s": 9.0
+  }
+ }
+}

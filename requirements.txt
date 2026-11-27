@@ -1,0 +1,11 @@
+# Python 3.10+ (developed on 3.12).  System packages are listed in README.md (FFmpeg, LaTeX + dvisvgm, Cairo/Pango).
+manim==0.22.1
+numpy
+contourpy
+Pillow
+sympy
+kokoro-onnx
+soundfile
+pyloudnorm
+fonttools
+brotli

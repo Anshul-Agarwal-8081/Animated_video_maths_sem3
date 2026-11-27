@@ -1,0 +1,278 @@
+{
+ "scene1": {
+  "duration": 25.945,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 6.355,
+    "sub": "Where is the highest point, and where is the lowest?"
+   },
+   {
+    "i": 1,
+    "start": 6.905,
+    "end": 11.432,
+    "sub": "Engineers ask the same question about cost, stress and energy."
+   },
+   {
+    "i": 2,
+    "start": 11.982,
+    "end": 18.781,
+    "sub": "A landscape is a function of two variables: z = f(x, y)"
+   },
+   {
+    "i": 3,
+    "start": 19.331,
+    "end": 24.745,
+    "sub": "(x, y) fixes a position on the ground; z is the height above it."
+   }
+  ]
+ },
+ "scene2": {
+  "duration": 44.411,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 11.295,
+    "sub": "f\u2093 = slope walking in the x direction (y fixed); f_y = slope in the y direction."
+   },
+   {
+    "i": 1,
+    "start": 11.845,
+    "end": 19.827,
+    "sub": "The gradient collects both slopes."
+   },
+   {
+    "i": 2,
+    "start": 20.377,
+    "end": 23.944,
+    "sub": "The gradient points uphill, along the steepest ascent."
+   },
+   {
+    "i": 3,
+    "start": 24.494,
+    "end": 28.168,
+    "sub": "Slide a point down the bowl and watch its tangent plane."
+   },
+   {
+    "i": 4,
+    "start": 28.718,
+    "end": 33.654,
+    "sub": "At the bottom the tangent plane is horizontal and the gradient is zero."
+   },
+   {
+    "i": 5,
+    "start": 34.204,
+    "end": 43.211,
+    "sub": "Critical point: both first partials vanish, or one does not exist (a cone's tip)."
+   }
+  ]
+ },
+ "scene3": {
+  "duration": 50.094,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 5.227,
+    "sub": "f(x, y) = x\u00b2 + y\u00b2"
+   },
+   {
+    "i": 1,
+    "start": 5.777,
+    "end": 12.118,
+    "sub": "f\u2093 = 2x and f_y = 2y both vanish at the origin, where f(0, 0) = 0."
+   },
+   {
+    "i": 2,
+    "start": 12.668,
+    "end": 19.58,
+    "sub": "Elsewhere x\u00b2 + y\u00b2 > 0, so nearby values are larger: a local minimum."
+   },
+   {
+    "i": 3,
+    "start": 20.13,
+    "end": 28.989,
+    "sub": "Flip it: \u2212x\u00b2 \u2212 y\u00b2 \u2264 0 near the origin, so it is a local maximum."
+   },
+   {
+    "i": 4,
+    "start": 29.539,
+    "end": 34.52,
+    "sub": "g(x, y) = x\u00b2 \u2212 y\u00b2"
+   },
+   {
+    "i": 5,
+    "start": 35.07,
+    "end": 40.784,
+    "sub": "Along the x axis the curve rises; along the y axis it falls."
+   },
+   {
+    "i": 6,
+    "start": 41.334,
+    "end": 48.894,
+    "sub": "Higher and lower values lie arbitrarily close: a saddle point."
+   }
+  ]
+ },
+ "scene4": {
+  "duration": 46.614,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 7.178,
+    "sub": "Slice the surface at a constant height z = c, then look straight down."
+   },
+   {
+    "i": 1,
+    "start": 7.728,
+    "end": 11.415,
+    "sub": "Each curve joins points where f has the same value."
+   },
+   {
+    "i": 2,
+    "start": 11.965,
+    "end": 19.561,
+    "sub": "x\u00b2 + y\u00b2 = c gives circles; values increase outward."
+   },
+   {
+    "i": 3,
+    "start": 20.111,
+    "end": 23.67,
+    "sub": "Closed loops, rising outward: local minimum."
+   },
+   {
+    "i": 4,
+    "start": 24.22,
+    "end": 30.233,
+    "sub": "Same circles, values falling outward: local maximum."
+   },
+   {
+    "i": 5,
+    "start": 30.783,
+    "end": 39.321,
+    "sub": "x\u00b2 \u2212 y\u00b2 = c gives hyperbolas; level 0 is two crossing lines."
+   },
+   {
+    "i": 6,
+    "start": 39.871,
+    "end": 45.414,
+    "sub": "Curves crossing, high on two sides and low on two: saddle point."
+   }
+  ]
+ },
+ "scene5": {
+  "duration": 84.402,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 10.756,
+    "sub": "Local: extreme near a point.  Absolute: extreme on the whole region."
+   },
+   {
+    "i": 1,
+    "start": 11.306,
+    "end": 20.658,
+    "sub": "f = x\u2074 \u2212 2x\u00b2 + y\u2074 \u2212 2y\u00b2  on  \u22122 \u2264 x, y \u2264 2"
+   },
+   {
+    "i": 2,
+    "start": 21.208,
+    "end": 34.148,
+    "sub": "f\u2093 = 4x(x\u00b2 \u2212 1) = 0 and f_y = 4y(y\u00b2 \u2212 1) = 0 give nine critical points."
+   },
+   {
+    "i": 3,
+    "start": 34.698,
+    "end": 42.966,
+    "sub": "f\u2093\u2093 = 12x\u00b2 \u2212 4,  f_yy = 12y\u00b2 \u2212 4,  f\u2093_y = 0"
+   },
+   {
+    "i": 4,
+    "start": 43.516,
+    "end": 50.682,
+    "sub": "(0, 0): D = 16, f\u2093\u2093 < 0: local maximum, f = 0"
+   },
+   {
+    "i": 5,
+    "start": 51.232,
+    "end": 60.623,
+    "sub": "(\u00b11, \u00b11): D = 64, f\u2093\u2093 > 0: local minima, f = \u22122"
+   },
+   {
+    "i": 6,
+    "start": 61.173,
+    "end": 65.507,
+    "sub": "(0, \u00b11) and (\u00b11, 0): D = \u221232: saddle points, f = \u22121"
+   },
+   {
+    "i": 7,
+    "start": 66.057,
+    "end": 72.92,
+    "sub": "At each corner f = 16, yet the gradient there is (24, 24), not zero."
+   },
+   {
+    "i": 8,
+    "start": 73.47,
+    "end": 83.202,
+    "sub": "Absolute maximum 16 at (\u00b12, \u00b12); absolute minimum \u22122 at (\u00b11, \u00b11)."
+   }
+  ]
+ },
+ "scene6": {
+  "duration": 75.214,
+  "cues": [
+   {
+    "i": 0,
+    "start": 0.8,
+    "end": 9.148,
+    "sub": "h(x, y) = x\u00b3 + y\u00b3 \u2212 3xy"
+   },
+   {
+    "i": 1,
+    "start": 9.698,
+    "end": 18.876,
+    "sub": "h_x = 3x\u00b2 \u2212 3y = 0 and h_y = 3y\u00b2 \u2212 3x = 0 give y = x\u00b2, x = y\u00b2."
+   },
+   {
+    "i": 2,
+    "start": 19.426,
+    "end": 23.66,
+    "sub": "Critical points: (0, 0) and (1, 1)"
+   },
+   {
+    "i": 3,
+    "start": 24.21,
+    "end": 32.564,
+    "sub": "h\u2093\u2093 = 6x,  h_yy = 6y,  h\u2093_y = \u22123"
+   },
+   {
+    "i": 4,
+    "start": 33.114,
+    "end": 38.271,
+    "sub": "(0, 0): D = 0 \u2212 9 = \u22129 < 0: saddle point"
+   },
+   {
+    "i": 5,
+    "start": 38.821,
+    "end": 48.477,
+    "sub": "(1, 1): D = 36 \u2212 9 = 27 > 0, h\u2093\u2093 = 6 > 0: local minimum, h = \u22121"
+   },
+   {
+    "i": 6,
+    "start": 49.027,
+    "end": 59.669,
+    "sub": "D > 0: max or min (sign of f\u2093\u2093).  D < 0: saddle.  D = 0: inconclusive."
+   },
+   {
+    "i": 7,
+    "start": 60.219,
+    "end": 66.214,
+    "sub": "On a closed region: list every candidate, boundary included, and compare."
+   }
+  ]
+ }
+}

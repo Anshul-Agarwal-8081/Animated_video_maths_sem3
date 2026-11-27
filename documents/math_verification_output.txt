@@ -1,0 +1,46 @@
+== Scene 3 examples ==
+PASS  x^2+y^2: only critical point is origin
+PASS  x^2+y^2: origin is local min (D=4, fxx=2, f(0,0)=0)
+PASS  -x^2-y^2: only critical point is origin
+PASS  -x^2-y^2: origin is local max (D=4, fxx=-2, f(0,0)=0)
+PASS  x^2-y^2: only critical point is origin
+PASS  x^2-y^2: origin is saddle (D=-4, fxx=2, f(0,0)=0)
+== Scene 5 polynomial ==
+PASS  nine critical points {0,+-1}^2
+    (-1, -1) ('local min', 64, 8, -2)
+    (-1, 0) ('saddle', -32, 8, -1)
+    (-1, 1) ('local min', 64, 8, -2)
+    (0, -1) ('saddle', -32, -4, -1)
+    (0, 0) ('local max', 16, -4, 0)
+    (0, 1) ('saddle', -32, -4, -1)
+    (1, -1) ('local min', 64, 8, -2)
+    (1, 0) ('saddle', -32, 8, -1)
+    (1, 1) ('local min', 64, 8, -2)
+PASS  (0,0) local max, f=0, D=16, fxx=-4
+PASS  (1, 1) local min f=-2 D=64 fxx=8
+PASS  (1, -1) local min f=-2 D=64 fxx=8
+PASS  (-1, 1) local min f=-2 D=64 fxx=8
+PASS  (-1, -1) local min f=-2 D=64 fxx=8
+PASS  (0, 1) saddle f=-1 D=-32
+PASS  (0, -1) saddle f=-1 D=-32
+PASS  (1, 0) saddle f=-1 D=-32
+PASS  (-1, 0) saddle f=-1 D=-32
+== Boundary analysis (edge x=2, others symmetric) ==
+    f(2,t) = t**4 - 2*t**2 + 8
+    edge candidates: {-1: 7, 0: 8, 1: 7, -2: 16, 2: 16}
+PASS  edge max is 16 at the corners t=+-2
+PASS  edge min is 7
+PASS  all four corners give 16
+PASS  gradient at corner (2,2) is nonzero [24, 24] (max is NOT a critical point)
+== Brute-force grid cross-check ==
+PASS  grid max = 16.000000 == 16
+PASS  grid min = -2.000000 == -2
+PASS  max attained only at the 4 corners
+PASS  min attained only at (+-1,+-1)
+== Scene 2: cone, derivative does not exist at tip ==
+PASS  cone f_x along x-axis from the right is +1 and from the left is -1 (no tangent plane at tip)
+== Scene 6 recap example h = x^3+y^3-3xy (optional check) ==
+    real critical points: [(0, 0), (1, 1)]
+    {(0, 0): ('saddle', -9, 0, 0), (1, 1): ('local min', 27, 6, -1)}
+
+ALL CHECKS PASSED
